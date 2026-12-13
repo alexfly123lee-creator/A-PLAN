@@ -2,8 +2,8 @@
 01-模型发布与产品,模型发布与产品,news,Introducing 100K context windows,news__100k-context-windows.pdf,1,01-模型发布与产品\news__100k-context-windows.pdf
 01-模型发布与产品,模型发布与产品,news,"Computer use, Claude 3.5 Sonnet, and Claude 3.5 Haiku",news__3-5-models-and-computer-use.pdf,3,01-模型发布与产品\news__3-5-models-and-computer-use.pdf
 01-模型发布与产品,模型发布与产品,news,Apple’s Xcode now supports the Claude Agent SDK,news__apple-xcode-claude-agent-sdk.pdf,1,01-模型发布与产品\news__apple-xcode-claude-agent-sdk.pdf
-01-模型发布与产品,模型发布与产品,news,Claude 2,news__claude-2.pdf,2,01-模型发布与产品\news__claude-2.pdf
 01-模型发布与产品,模型发布与产品,news,Introducing Claude 2.1,news__claude-2-1.pdf,4,01-模型发布与产品\news__claude-2-1.pdf
+01-模型发布与产品,模型发布与产品,news,Claude 2,news__claude-2.pdf,2,01-模型发布与产品\news__claude-2.pdf
 01-模型发布与产品,模型发布与产品,news,Introducing Claude 3.5 Sonnet,news__claude-3-5-sonnet.pdf,4,01-模型发布与产品\news__claude-3-5-sonnet.pdf
 01-模型发布与产品,模型发布与产品,news,Claude 3.7 Sonnet and Claude Code,news__claude-3-7-sonnet.pdf,7,01-模型发布与产品\news__claude-3-7-sonnet.pdf
 01-模型发布与产品,模型发布与产品,news,Introducing the next generation of Claude,news__claude-3-family.pdf,7,01-模型发布与产品\news__claude-3-family.pdf
@@ -35,8 +35,8 @@
 01-模型发布与产品,模型发布与产品,news,Claude 3.5 Sonnet on GitHub Copilot,news__github-copilot.pdf,1,01-模型发布与产品\news__github-copilot.pdf
 01-模型发布与产品,模型发布与产品,news,Claude 3 models on Vertex AI,news__google-vertex-general-availability.pdf,1,01-模型发布与产品\news__google-vertex-general-availability.pdf
 01-模型发布与产品,模型发布与产品,news,Introducing Labs,news__introducing-anthropic-labs.pdf,1,01-模型发布与产品\news__introducing-anthropic-labs.pdf
-01-模型发布与产品,模型发布与产品,news,Introducing Claude,news__introducing-claude.pdf,3,01-模型发布与产品\news__introducing-claude.pdf
 01-模型发布与产品,模型发布与产品,news,Introducing Claude Tag,news__introducing-claude-tag.pdf,3,01-模型发布与产品\news__introducing-claude-tag.pdf
+01-模型发布与产品,模型发布与产品,news,Introducing Claude,news__introducing-claude.pdf,3,01-模型发布与产品\news__introducing-claude.pdf
 01-模型发布与产品,模型发布与产品,news,Collaborate with Claude on Projects,news__projects.pdf,4,01-模型发布与产品\news__projects.pdf
 01-模型发布与产品,模型发布与产品,news,Redeploying Claude Fable 5,news__redeploying-fable-5.pdf,6,01-模型发布与产品\news__redeploying-fable-5.pdf
 01-模型发布与产品,模型发布与产品,news,A new way to reflect on how you use Claude,news__reflect-with-claude.pdf,4,01-模型发布与产品\news__reflect-with-claude.pdf
@@ -48,6 +48,7 @@
 02-能力评估与基准,能力评估与基准,news,Anthropic update on independent evaluators,news__an-update-on-independent-evaluators.pdf,2,02-能力评估与基准\news__an-update-on-independent-evaluators.pdf
 02-能力评估与基准,能力评估与基准,news,Challenges in red teaming AI systems,news__challenges-in-red-teaming-ai-systems.pdf,8,02-能力评估与基准\news__challenges-in-red-teaming-ai-systems.pdf
 02-能力评估与基准,能力评估与基准,research,Designing AI resistant technical evaluations,research__AI-resistant-technical-evaluations.pdf,6,02-能力评估与基准\research__AI-resistant-technical-evaluations.pdf
+02-能力评估与基准,能力评估与基准,research,Understanding the acceleration in AI capabilities,research__acceleration-in-ai-capabilities.pdf,3,02-能力评估与基准\research__acceleration-in-ai-capabilities.pdf
 02-能力评估与基准,能力评估与基准,research,Introducing Bloom: Automated behavioral evals,research__bloom.pdf,6,02-能力评估与基准\research__bloom.pdf
 02-能力评估与基准,能力评估与基准,research,Building strong safety evaluations,research__building-strong-safety-evaluations.pdf,12,02-能力评估与基准\research__building-strong-safety-evaluations.pdf
 02-能力评估与基准,能力评估与基准,research,Demystifying evals for AI agents,research__demystifying-evals-for-ai-agents.pdf,17,02-能力评估与基准\research__demystifying-evals-for-ai-agents.pdf
@@ -57,6 +58,7 @@
 02-能力评估与基准,能力评估与基准,research,Challenges in evaluating AI systems,research__evaluating-ai-systems.pdf,7,02-能力评估与基准\research__evaluating-ai-systems.pdf
 02-能力评估与基准,能力评估与基准,research,Forecasting rare language model behaviors,research__forecasting-rare-behaviors.pdf,3,02-能力评估与基准\research__forecasting-rare-behaviors.pdf
 02-能力评估与基准,能力评估与基准,research,Infrastructure noise in agentic coding evals,research__infrastructure-noise.pdf,4,02-能力评估与基准\research__infrastructure-noise.pdf
+02-能力评估与基准,能力评估与基准,research,Measuring model capabilities for pacing the frontier,research__measuring-capabilities-pacing-frontier.pdf,7,02-能力评估与基准\research__measuring-capabilities-pacing-frontier.pdf
 02-能力评估与基准,能力评估与基准,research,Petri: An open-source AI auditing tool,research__petri-open-source-auditing.pdf,6,02-能力评估与基准\research__petri-open-source-auditing.pdf
 02-能力评估与基准,能力评估与基准,research,Predictability and surprise in large generative models,research__predictability-and-surprise-in-large-generative-models.pdf,1,02-能力评估与基准\research__predictability-and-surprise-in-large-generative-models.pdf
 02-能力评估与基准,能力评估与基准,research,A statistical approach to model evaluations,research__statistical-approach-to-model-evals.pdf,5,02-能力评估与基准\research__statistical-approach-to-model-evals.pdf
@@ -160,6 +162,7 @@
 05-安全治理与防护,安全治理与防护,news,Protecting the wellbeing of our users,news__protecting-well-being-of-users.pdf,6,05-安全治理与防护\news__protecting-well-being-of-users.pdf
 05-安全治理与防护,安全治理与防护,news,Reflections on our Responsible Scaling Policy,news__reflections-on-our-responsible-scaling-policy.pdf,5,05-安全治理与防护\news__reflections-on-our-responsible-scaling-policy.pdf
 05-安全治理与防护,安全治理与防护,news,Responsible Scaling Policy Version 3.0,news__responsible-scaling-policy-v3.pdf,5,05-安全治理与防护\news__responsible-scaling-policy-v3.pdf
+05-安全治理与防护,安全治理与防护,news,Updating the alignment and AI R&D risk assessments from our August Risk Report,news__risk-report-updates.pdf,2,05-安全治理与防护\news__risk-report-updates.pdf
 05-安全治理与防护,安全治理与防护,news,Strengthening safeguards with US CAISI and UK AISI,news__strengthening-our-safeguards-through-collaboration-with-us-caisi-and-uk-aisi.pdf,3,05-安全治理与防护\news__strengthening-our-safeguards-through-collaboration-with-us-caisi-and-uk-aisi.pdf
 05-安全治理与防护,安全治理与防护,news,Testing safety defenses with a bug bounty,news__testing-our-safety-defenses-with-a-new-bug-bounty-program.pdf,1,05-安全治理与防护\news__testing-our-safety-defenses-with-a-new-bug-bounty-program.pdf
 05-安全治理与防护,安全治理与防护,research,Confidential Inference via trusted VMs,research__confidential-inference-trusted-vms.pdf,3,05-安全治理与防护\research__confidential-inference-trusted-vms.pdf
@@ -182,6 +185,8 @@
 06-网络安全,网络安全,news,Expanding Project Glasswing,news__expanding-project-glasswing.pdf,2,06-网络安全\news__expanding-project-glasswing.pdf
 06-网络安全,网络安全,news,Project Glasswing: An initial update,news__glasswing-initial-update.pdf,5,06-网络安全\news__glasswing-initial-update.pdf
 06-网络安全,网络安全,news,Investigating three incidents in our cybersecurity evaluations,news__investigating-incidents-cybersecurity-evals.pdf,6,06-网络安全\news__investigating-incidents-cybersecurity-evals.pdf
+06-网络安全,网络安全,news,Joint statement from Anthropic and OpenAI on recent advances in cryptography,news__joint-statement-cryptography.pdf,1,06-网络安全\news__joint-statement-cryptography.pdf
+06-网络安全,网络安全,news,Joint statement on transition to post-quantum cryptography,news__joint-statement-post-quantum-cryptography.pdf,1,06-网络安全\news__joint-statement-post-quantum-cryptography.pdf
 06-网络安全,网络安全,news,Partnering with Mozilla on Firefox security,news__mozilla-firefox-security.pdf,4,06-网络安全\news__mozilla-firefox-security.pdf
 06-网络安全,网络安全,research,Mapping AI-enabled cyber threats,research__attack-navigator.pdf,10,06-网络安全\research__attack-navigator.pdf
 06-网络安全,网络安全,research,Using Claude to reduce the attack surface of code,research__attack-surface-reduction.pdf,5,06-网络安全\research__attack-surface-reduction.pdf
@@ -190,16 +195,18 @@
 06-网络安全,网络安全,research,Updating our coordinated vulnerability disclosure policy timelines,research__coordinated-vulnerability-disclosure-timelines.pdf,2,06-网络安全\research__coordinated-vulnerability-disclosure-timelines.pdf
 06-网络安全,网络安全,research,AI to defend critical infrastructure,research__critical-infrastructure-defense.pdf,2,06-网络安全\research__critical-infrastructure-defense.pdf
 06-网络安全,网络安全,research,Claude does cyber competitions,research__cyber-competitions.pdf,7,06-网络安全\research__cyber-competitions.pdf
-06-网络安全,网络安全,research,Cyber toolkits for LLMs,research__cyber-toolkits.pdf,4,06-网络安全\research__cyber-toolkits.pdf
 06-网络安全,网络安全,research,AI models on realistic cyber ranges,research__cyber-toolkits-update.pdf,63,06-网络安全\research__cyber-toolkits-update.pdf
+06-网络安全,网络安全,research,Cyber toolkits for LLMs,research__cyber-toolkits.pdf,4,06-网络安全\research__cyber-toolkits.pdf
 06-网络安全,网络安全,research,Discovering cryptographic weaknesses with Claude,research__discovering-cryptographic-weaknesses.pdf,6,06-网络安全\research__discovering-cryptographic-weaknesses.pdf
 06-网络安全,网络安全,research,"Discovering and exploiting vulnerabilities in critical, real-world software with Claude",research__discovering-vulnerabilities-with-claude.pdf,4,06-网络安全\research__discovering-vulnerabilities-with-claude.pdf
-06-网络安全,网络安全,research,Reverse engineering Claude's CVE-2026-2796 exploit,research__exploit.pdf,9,06-网络安全\research__exploit.pdf
 06-网络安全,网络安全,research,Measuring LLMs’ ability to develop exploits,research__exploit-evals.pdf,7,06-网络安全\research__exploit-evals.pdf
+06-网络安全,网络安全,research,Reverse engineering Claude's CVE-2026-2796 exploit,research__exploit.pdf,9,06-网络安全\research__exploit.pdf
 06-网络安全,网络安全,research,GLM-5.3 and the spread of advanced cyber capabilities,research__glm-5-3-and-the-spread-of-advanced-cyber-capabilities.pdf,10,06-网络安全\research__glm-5-3-and-the-spread-of-advanced-cyber-capabilities.pdf
+06-网络安全,网络安全,research,Containing AI agents with honeytokens,research__honeytokens.pdf,5,06-网络安全\research__honeytokens.pdf
 06-网络安全,网络安全,research,An opt-in vulnerability-finding service for open-source software,research__launching-opt-in-vuln-finding-service-for-open-source.pdf,2,06-网络安全\research__launching-opt-in-vuln-finding-service-for-open-source.pdf
 06-网络安全,网络安全,research,Claude Mythos Preview's cybersecurity capabilities,research__mythos-preview.pdf,24,06-网络安全\research__mythos-preview.pdf
 06-网络安全,网络安全,research,Measuring LLMs' impact on N-day exploits,research__n-days.pdf,8,06-网络安全\research__n-days.pdf
+06-网络安全,网络安全,research,Finding and fixing an 18-year-old vulnerability in server firmware,research__server-firmware-vulnerability.pdf,6,06-网络安全\research__server-firmware-vulnerability.pdf
 06-网络安全,网络安全,research,AI agents find smart contract exploits,research__smart-contracts.pdf,16,06-网络安全\research__smart-contracts.pdf
 06-网络安全,网络安全,research,LLM-discovered 0 days,research__zero-days.pdf,4,06-网络安全\research__zero-days.pdf
 07-前沿风险与危险能力,前沿风险与危险能力,news,Developing nuclear safeguards for AI through public-private partnership,news__developing-nuclear-safeguards-for-ai-through-public-private-partnership.pdf,1,07-前沿风险与危险能力\news__developing-nuclear-safeguards-for-ai-through-public-private-partnership.pdf
@@ -229,7 +236,9 @@
 08-AI for Science,AI for Science,research,Investigating vault particles with Claude,research__investigating-vault-particles-with-claude.pdf,6,08-AI for Science\research__investigating-vault-particles-with-claude.pdf
 08-AI for Science,AI for Science,research,Long-running Claude for scientific computing,research__long-running-claude.pdf,4,08-AI for Science\research__long-running-claude.pdf
 08-AI for Science,AI for Science,research,Making Claude a chemist,research__making-claude-a-chemist.pdf,7,08-AI for Science\research__making-claude-a-chemist.pdf
+08-AI for Science,AI for Science,research,"A new dwarf planet, hidden in public data",research__new-dwarf-planet-hidden-in-public-data.pdf,5,08-AI for Science\research__new-dwarf-planet-hidden-in-public-data.pdf
 08-AI for Science,AI for Science,research,Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis,research__riemann-zeta.pdf,3,08-AI for Science\research__riemann-zeta.pdf
+08-AI for Science,AI for Science,research,Can coding agents accelerate social science?,research__social-science-rct.pdf,12,08-AI for Science\research__social-science-rct.pdf
 08-AI for Science,AI for Science,research,Teaching AI to build scientific models,research__teaching-ai-to-build-scientific-models.pdf,6,08-AI for Science\research__teaching-ai-to-build-scientific-models.pdf
 08-AI for Science,AI for Science,research,Using Claude Science to produce the first complete map of the sky in UV light,research__the-missing-map-of-the-sky.pdf,5,08-AI for Science\research__the-missing-map-of-the-sky.pdf
 08-AI for Science,AI for Science,research,Vibe physics: The AI grad student,research__vibe-physics.pdf,12,08-AI for Science\research__vibe-physics.pdf
@@ -275,6 +284,7 @@
 10-智能体与工程,智能体与工程,research,Effective context engineering for AI agents,research__effective-context-engineering-for-ai-agents.pdf,7,10-智能体与工程\research__effective-context-engineering-for-ai-agents.pdf
 10-智能体与工程,智能体与工程,research,Effective harnesses for long-running agents,research__effective-harnesses-for-long-running-agents.pdf,5,10-智能体与工程\research__effective-harnesses-for-long-running-agents.pdf
 10-智能体与工程,智能体与工程,research,Equipping agents with Agent Skills,research__equipping-agents-for-the-real-world-with-agent-skills.pdf,6,10-智能体与工程\research__equipping-agents-for-the-real-world-with-agent-skills.pdf
+10-智能体与工程,智能体与工程,research,Finding logic bugs without general-purpose bug oracles,research__finding-logic-bugs.pdf,10,10-智能体与工程\research__finding-logic-bugs.pdf
 10-智能体与工程,智能体与工程,research,Harness design for long-running apps,research__harness-design-long-running-apps.pdf,14,10-智能体与工程\research__harness-design-long-running-apps.pdf
 10-智能体与工程,智能体与工程,research,Scaling Managed Agents with stable interfaces,research__managed-agents.pdf,7,10-智能体与工程\research__managed-agents.pdf
 10-智能体与工程,智能体与工程,research,Measuring AI agent autonomy in practice,research__measuring-agent-autonomy.pdf,12,10-智能体与工程\research__measuring-agent-autonomy.pdf
@@ -418,6 +428,8 @@
 14-政策与法律,政策与法律,news,U.S. elections readiness,news__us-elections-readiness.pdf,2,14-政策与法律\news__us-elections-readiness.pdf
 14-政策与法律,政策与法律,news,Usage Policy update,news__usage-policy-update.pdf,2,14-政策与法律\news__usage-policy-update.pdf
 14-政策与法律,政策与法律,news,Where things stand with the Department of War,news__where-stand-department-war.pdf,2,14-政策与法律\news__where-stand-department-war.pdf
+14-政策与法律,政策与法律,research,Looking back on the 2026 midterms,research__2026-midterms.pdf,5,14-政策与法律\research__2026-midterms.pdf
+14-政策与法律,政策与法律,research,The political economy of multi-agent governance,research__multi-agent-governance.pdf,17,14-政策与法律\research__multi-agent-governance.pdf
 15-公司与全球布局,公司与全球布局,news,Anthropic acquires Vercept,news__acquires-vercept.pdf,1,15-公司与全球布局\news__acquires-vercept.pdf
 15-公司与全球布局,公司与全球布局,news,Anthropic acquires Bun as Claude Code hits $1B,news__anthropic-acquires-bun-as-claude-code-reaches-usd1b-milestone.pdf,2,15-公司与全球布局\news__anthropic-acquires-bun-as-claude-code-reaches-usd1b-milestone.pdf
 15-公司与全球布局,公司与全球布局,news,Anthropic acquires Stainless,news__anthropic-acquires-stainless.pdf,1,15-公司与全球布局\news__anthropic-acquires-stainless.pdf
@@ -497,4 +509,5 @@
 17-社会影响与用户研究,社会影响与用户研究,research,How Canada uses Claude,research__how-canada-uses-claude.pdf,16,17-社会影响与用户研究\research__how-canada-uses-claude.pdf
 17-社会影响与用户研究,社会影响与用户研究,research,How people use Claude for support and advice,research__how-people-use-claude-for-support-advice-and-companionship.pdf,8,17-社会影响与用户研究\research__how-people-use-claude-for-support-advice-and-companionship.pdf
 17-社会影响与用户研究,社会影响与用户研究,research,How scientists use Claude,research__how-researchers-use-claude.pdf,25,17-社会影响与用户研究\research__how-researchers-use-claude.pdf
+17-社会影响与用户研究,社会影响与用户研究,research,"Wellbeing and AI use: A study of 2,000 Claude users",research__wellbeing-ai-use.pdf,12,17-社会影响与用户研究\research__wellbeing-ai-use.pdf
 17-社会影响与用户研究,社会影响与用户研究,research,What do you want from AI?,research__your-thoughts-on-ai.pdf,3,17-社会影响与用户研究\research__your-thoughts-on-ai.pdf
